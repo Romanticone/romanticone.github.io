@@ -86,13 +86,13 @@ myControllers.controller('PublicationCtrl', ['$scope', '$http',
   }
 ]);
 
-// myControllers.controller('ResearchCtrl', ['$scope', '$http',
-//   function($scope, $http) {
-//     $http.get('data/project.json').success(function(data) {
-//       $scope.projects = data;
-//     });
-//   }
-// ]);
+myControllers.controller('ResearchCtrl', ['$scope', '$http',
+  function($scope, $http) {
+    $http.get('data/project.json').success(function(data) {
+      $scope.projects = data;
+    });
+  }
+]);
 
 myControllers.controller('ServiceCtrl', ['$scope', '$http',
   function($scope, $http) {
