@@ -18,10 +18,10 @@ myApp.config(['$routeProvider',
         templateUrl: 'pages/publication.html',
         controller: 'PublicationCtrl'
       }).
-      // when('/research', {
-      //   templateUrl: 'pages/research.html',
-      //   controller: 'ResearchCtrl'
-      // }).
+      when('/research', {
+        templateUrl: 'pages/research.html',
+        controller: 'ResearchCtrl'
+      }).
       when('/teach', {
         templateUrl: 'pages/teach.html',
         controller: 'TeachCtrl'
